@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pytest
+httpx
+alembic
+apscheduler
+twilio
+python-multipart
+slowapi
+reportlab
+qrcode
+pillow

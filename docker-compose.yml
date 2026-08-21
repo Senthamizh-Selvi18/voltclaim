@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: voltclaim
+      POSTGRES_PASSWORD: voltclaim
+      POSTGRES_DB: voltclaim
+    ports:
+      - "5432:5432"
+    volumes:
+      - voltclaim_pgdata:/var/lib/postgresql/data
+
+volumes:
+  voltclaim_pgdata:
